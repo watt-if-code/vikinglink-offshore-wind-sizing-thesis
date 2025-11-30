@@ -78,6 +78,10 @@ def sidebar_inputs():
     st.sidebar.subheader("Objective")
     mode = st.sidebar.radio("Choose objective", ["Minimise Unmet (then choose lowest 10-year CoE)", "Maximise Profit % (needs price CSV)"])
 
+
+# Comments 
+
+
     # Finance (10-year horizon) with defaults from YAML
     fin = defaults.get("finance_defaults", {})
     dr_def = float(fin.get("discount_rate", 0.07))
