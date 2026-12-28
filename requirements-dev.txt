@@ -1,0 +1,4 @@
+# For the ranking notebook and the tests
+-r requirements.txt
+jupyterlab
+pytest
