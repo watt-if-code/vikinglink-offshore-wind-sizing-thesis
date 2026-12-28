@@ -1,0 +1,6 @@
+[server]
+# Skip the email question Streamlit asks in the terminal on a new computer.
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
