@@ -1,0 +1,42 @@
+nameplate_kw: 1190000   # 170 x 7 MW, the SAM wind farm
+
+battery_eta_rt: 0.90
+battery_soc_min: 0.05
+
+eur_to_gbp: 0.84662     # 2024 average, European Central Bank
+wind_units: kw
+assume_year: 2024
+
+# NEW behaviour
+auto_fill_missing: false
+use_overlap_only: true
+
+# Optimiser grid (Duration mode)
+opt_w_low_x: 0.5
+opt_w_high_x: 2.5
+opt_w_pts: 16
+opt_h_low: 0.0
+opt_h_high: 12.0
+opt_h_pts: 16
+
+# Battery economics
+batt_capex_e_gbp_per_kwh: 120.0
+batt_capex_p_gbp_per_kw: 200.0
+batt_fopex_pct_per_year: 3.0
+batt_life_years: 12
+wacc_pct_bess: 7.0
+
+# Wind finance (M4.1)
+wind_capex_per_kw: 1400.0
+wind_fom_per_kwyr: 40.0
+wind_vom_per_mwh: 2.0
+wind_life_years: 25
+wacc_pct_wind: 7.0
+
+# Battery power sizing
+power_ratio: 0.25
+
+# Capacity-mode defaults
+cap_low_mwh: 0.0
+cap_high_mwh: 2000.0
+cap_pts: 16
