@@ -1,0 +1,5 @@
+__pycache__/
+.ipynb_checkpoints/
+data/the dataset.csv
+data/the_monthly_interconnector_metrics.xlsx
+.venv/
